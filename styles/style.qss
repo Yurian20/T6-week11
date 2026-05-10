@@ -1,0 +1,81 @@
+QMainWindow {
+    background-color: #f4f6f9;
+}
+
+
+/* ================= TITLE ================= */
+
+#title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c3e50;
+    padding: 15px;
+}
+
+
+/* ================= BUTTON ================= */
+
+QPushButton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #2980b9;
+}
+
+QPushButton:pressed {
+    background-color: #1f6692;
+}
+
+
+/* ================= TABLE ================= */
+
+QTableWidget {
+    background-color: white;
+    color: #2c3e50;
+    border: 1px solid #dcdde1;
+    gridline-color: #dfe6e9;
+    font-size: 13px;
+    selection-background-color: #74b9ff;
+    selection-color: white;
+}
+
+
+QTableWidget::item {
+    padding: 6px;
+    color: #2c3e50;
+    background-color: white;
+}
+
+
+QTableWidget::item:selected {
+    background-color: #3498db;
+    color: white;
+}
+
+
+/* ================= HEADER ================= */
+
+QHeaderView::section {
+    background-color: #34495e;
+    color: white;
+    padding: 10px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* ================= STATUS BAR ================= */
+
+QStatusBar {
+    background: #ecf0f1;
+    color: #2c3e50;
+    padding: 5px;
+}
